@@ -7,7 +7,8 @@ import {
   Globe,
   Layers,
   Smartphone,
-  Coffee
+  Coffee,
+  Container,
 } from "lucide-react";
 
 const skills = [
@@ -61,6 +62,18 @@ const skills = [
     category: "Backend"
   },
   {
+  icon: <Server />,
+  name: "Nginx",
+  level: "Intermediate",
+  category: "DevOps"
+  },
+  {
+    icon: <Container/>,
+    name: "Docker",
+    level: "Intermediate",
+    category: "DevOps"
+  },
+  {
     icon: <Server />,
     name: "Express.js",
     level: "Intermediate",
@@ -71,6 +84,12 @@ const skills = [
     name: "MongoDB",
     level: "Intermediate",
     category: "Database"
+  },
+  {
+  icon: <Database />,
+  name: "SQL",
+  level: "Intermediate",
+  category: "Database"
   },
   {
     icon: <GitBranch />,
