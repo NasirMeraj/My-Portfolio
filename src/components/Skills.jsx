@@ -62,16 +62,16 @@ const skills = [
     category: "Backend"
   },
   {
-  icon: <Server />,
-  name: "Nginx",
-  level: "Intermediate",
-  category: "DevOps"
-  },
-  {
     icon: <Container/>,
     name: "Docker",
     level: "Intermediate",
     category: "DevOps"
+  },
+  {
+  icon: <Server />,
+  name: "Nginx",
+  level: "Intermediate",
+  category: "DevOps"
   },
   {
     icon: <Server />,
