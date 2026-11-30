@@ -4,9 +4,19 @@ import {
   CloudSun,
   TicTacToe,
   Clapperboard,
+  MessageSquare,
 } from "lucide-react";
 
 const projects = [
+  {
+    title: "ChatZone Real-Time Messaging App",
+    description:
+      "ChatZone is a full-stack real-time communication platform built with React, Node.js, Express, MongoDB, and Socket.io, featuring password authentication, private messaging,",
+    icon: <MessageSquare />,
+    tags: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "JWT"],
+    github: "https://github.com/NasirMeraj/ChatZone",
+    demo: "https://chatzone-8rmq.onrender.com",
+  },
   {
     title: "Cine-X Movies OTT Platform",
     description:
