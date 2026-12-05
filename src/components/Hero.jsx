@@ -2,7 +2,7 @@ import {
   ArrowRight,
   Download,
   Mail,
-  Code2
+  Code2,
 } from "lucide-react";
 
 function Hero() {
